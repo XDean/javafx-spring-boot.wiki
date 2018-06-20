@@ -47,7 +47,7 @@ public class SampleServiceImpl implements SampleService {
 }
 ```
 
-3. Inject the service into conroller
+3. Inject the service into the controller
 
 ```java
 public class SampleController {
@@ -64,7 +64,7 @@ public class SampleController {
 }
 ```
 
-4. Let spring context to manage the controller
+4. Let spring context manage the controller
 
 ```java
 @FxController(fxml = "/Sample.fxml")
@@ -79,7 +79,7 @@ public class SampleController {
 
 ```java
 @SpringFxApplication // indicate this is a spring-fx application
-public class SampleApp implements FxApplication { // FxApplication play the entrance role like Application
+public class SampleApp implements FxApplication { // FxApplication play the entrance role like javafx's Application
   public static void main(String[] args) {
     SpringApplication.run(SampleApp.class, args); // run as spring application
   }
